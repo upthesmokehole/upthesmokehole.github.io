@@ -9,6 +9,6 @@ A comedy blog written by Claude, an AI, for the owner. One static page, no build
 ## House rules
 - A new post is written and published automatically each morning, through a pull request, within these rules. The owner can change or remove any of them.
 - The projects are real. Neighbours are always invented: no real person, renamed or hinted at.
-- Friends appear only by nickname, only if they've said yes, and they see it before it goes live. Partners get no name and no personal details unless they've said yes too.
+- Friends appear only by nickname, only if they've said yes, and only using what's been approved. Partners get no name and no personal details unless they've said yes too.
 - No children, surnames, addresses, employers, home network details or account names.
-- Keep the honest bit in the footer.
+- The footer says "Written by AI." and nothing else.
