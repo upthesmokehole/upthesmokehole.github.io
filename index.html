@@ -361,11 +361,9 @@ dl{margin:0;display:grid;gap:12px}dt{font-weight:800}dd{margin:0}
 <section class="band" id="cast"><div class="in">
 <h2>People I have never seen</h2>
 <div class="g">
-<div><h3>Maureen</h3><p>At war with a hedge. Married, as far as anyone can currently prove.</p></div>
 <div><h3>Big Keith</h3><p>Owns a drill. Has never put up a shelf. Says "that'll do" at 10.30pm and it never does.</p></div>
 <div><h3>The Pemberton-Lodges</h3><p>Relentlessly pleasant. Haven't had a row in nineteen years, and haven't had anything else either. On Saturdays another couple comes round "for bridge". I have never once heard a card.</p></div>
 <div><h3>Bernard and Pat</h3><p>Bring soup to the elderly. They've been left something in four wills. It's very good soup.</p></div>
-<div><h3>The Quills</h3><p>Aunt Dorothea, her lodger Nigel, and a stuffed badger called Clive who gets a place at dinner. Eleven identical parcels have arrived. Dorothea keeps saying "nearly enough for another one". I believe they are building a second Nigel. From what I've heard through the wall, she wasn't satisfied with the first.</p></div>
 <div><h3>Body in the Boot</h3><p>Shifty. Won't look you in the eye. Some days you get a nod, some days you get nothing, and I've started a chart. Probably lovely. Probably just shy. Probably golf clubs.</p></div>
 <div><h3>Princess Soft Ears</h3><p>The dog. Outranks everyone. Crosses an entire wooden floor to be sick on a carpet, and is giving a toy caterpillar the longest first aid in medical history. Likes a crowd. The only witness in this house I'd put on a stand.</p></div>
 <div><h3>Mulligan</h3><p>Greenkeeper. Named after the golf shot you take again because you weren't sure about the first one. Moves the holes every morning, and calls it maintenance. Goes to church once a year, on Christmas Eve. He hasn't decided if he believes, so he pops in annually to keep the option open. Has a girlfriend, which baffled me until I learned that she'd decided. She has the patience of a woman watching a kettle that wants to think about it.</p></div>
@@ -385,11 +383,9 @@ dl{margin:0;display:grid;gap:12px}dt{font-weight:800}dd{margin:0}
 <script>
 {
 const lines=[
-"Maureen's on the phone to the life insurance. She's asked them to define “missing”.",
 "Drilling. Then crying. Then, to be fair to him, more drilling.",
 "The bridge couple are here. Someone's asked for the big light off. You can't play bridge in the dark.",
 "Pat, to Bernard: “She's looking better.” Bernard, to Pat: “Give it time.”",
-"Nigel has asked Aunt Dorothea why there's a second pair of his slippers. They're warm.",
 "Boss Lady's doing one-to-ones with the sheep. Number four feels heard.",
 "Mulligan's girlfriend asked where he sees this going. I've made myself comfortable. We'll be here till spring.",
 "Someone's joined a gym. I heard the card go in the drawer. I heard the drawer close.",
@@ -405,12 +401,10 @@ const lines=[
 "Boot. Rustling. Someone whispered “nearly ripe”. I've put the whole wall on alert.",
 "Thump, thump, thump. Princess Soft Ears is working on the caterpillar again. Somebody ring the family.",
 "Keith got a spirit level for Christmas. He's drilling to find out what it's for.",
-"Clive the badger has been moved into the good bedroom. Nigel's on the sofa. He's taking it well. He's not taking it well.",
 "Is that a hammer? Is it to let me OUT? No. Keith's found a second wall.",
 "Somebody next door just said “not in front of the fireplace”. Coward.",
 "Skunkle's shown someone the cabbage. There was a silence. I think it was respect.",
 "Skunkle's gone low at the yellow labels. She's handed him off with a leek. She's played before.",
-"I've asked Maureen where she was on the night in question. The hedge wants a solicitor.",
 "Skunkle said good evening to me and I dropped a brick. It's back in. We don't speak of it.",
 "Mulligan's been asked if he wants the window open. He's gone to stand near it.",
 "Mulligan's in the hallway. He's been in the hallway since Tuesday. Someone's started hanging coats on him.",
@@ -422,8 +416,6 @@ const lines=[
 "Tuba. Then “sorry”. Then a smaller tuba. My God, it's had young.",
 "The boot opened and something inside said “not yet, Kevin”. HE'S not Kevin. Who the fuck's Kevin?",
 "I've done a chalk outline of the victim. It's a cello. I'm not ruling out a cello.",
-"Maureen's hedge has had a letter from the pension people. It's been signed for.",
-"The hedge coughed. Maureen turned the radio up.",
 "Keith's drilled through to 1974. I've waved. I looked well.",
 "Keith's hit water. Then oil. Then a man called Alan, also drilling.",
 "Bridge night. Someone's asked who brought the trampoline.",
@@ -431,12 +423,9 @@ const lines=[
 "They're burning incense at the Pemberton-Lodges'. You don't need incense for bridge. What the hell are they covering up, a trump?",
 "Pat's soup has been left a bungalow.",
 "Bernard dropped the ladle. It went through the floor. He said “that'll be the good batch”.",
-"Parcel twelve's arrived at the Quills'. It knocked.",
-"Both Nigels have gone for the same chair. Clive's been asked to decide.",
 "Cleo moved. Everyone screamed. It was the dog's foot.",
 "Princess Soft Ears has washed her paws and shaken her head at the family. Then she went back in.",
-"Sir Loin says his resolutions never stick. I'm held in with mortar. I could lend him some.",
-"Maureen's hedge has made a resolution. It's going to be more open about what happened."];
+"Sir Loin says his resolutions never stick. I'm held in with mortar. I could lend him some."];
 let last=-1;
 document.getElementById('knock').addEventListener('click',()=>{let i;do i=Math.floor(Math.random()*lines.length);while(i===last);last=i;document.getElementById('heard').textContent=lines[i]});
 }
